@@ -171,6 +171,7 @@ details[open] summary::before{content:"−"}
 .vids img,.shorts img{display:block;width:100%;height:auto;object-fit:cover;border-bottom:1.5px solid var(--ink)}.vids img{aspect-ratio:16/9}.shorts img{aspect-ratio:9/16}
 .vids a>span,.shorts a>span{padding:11px 14px 8px}
 .vids small,.shorts small{display:flex;justify-content:space-between;margin-top:auto;padding:0 14px 11px;font-size:14px;font-weight:500;color:var(--sub)}
+.vids small{flex-wrap:wrap;gap:0 10px}.vids .st{display:flex;gap:10px;margin-left:auto;white-space:nowrap}
 .shorts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:14px}
 .shorts a{font-size:14px}.shorts a>span{padding:9px 10px 6px}.shorts small{padding:0 10px 9px;font-size:13px}
 #tip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--cream);font-size:14px;padding:6px 11px;opacity:0;transition:opacity .12s;max-width:260px}
@@ -263,11 +264,11 @@ h2{font-size:29px}.head .sub{margin-left:0}.bar nav{flex-wrap:wrap;overflow:visi
 
 <div id="v-yt" hidden>
 <div class="yt" id="youtube"><div class="w"><h1>논문쓸결심 <span>with workgrit</span></h1><p class="links"><a href="https://www.youtube.com/@decisiontoresearch30" target="_blank" rel="noopener">유튜브 채널로 가기</a></p>
-<div class="facts num"><div><b>2,637명</b><span>구독자 (2026.12.24)</span></div><div><b>112,661회</b><span>누적 조회수</span></div><div><b>3,093시간</b><span>누적 시청 시간</span></div><div><b>46편</b><span>영상 (쇼츠 제외)</span></div></div></div></div>
+<div class="facts num"><div><b>2,637명</b><span>구독자</span></div><div><b>112,661회</b><span>누적 조회수</span></div><div><b>3,093시간</b><span>누적 시청 시간</span></div><div><b>46편</b><span>영상</span></div></div></div></div>
 <div class="w">
-<section id="growth"><div class="head"><h2>채널 성장 <span class="en" lang="en">Channel Growth</span></h2><p class="sub">유튜브 스튜디오, 2022.12.23 – 2026.12.23, 구독자는 2026.12.24 기준</p></div><div class="charts" id="charts"></div>
+<section id="growth"><div class="head"><h2>채널 성장 <span class="en" lang="en">Channel Growth</span></h2></div><div class="charts" id="charts"></div>
 <details><summary>숫자를 표로 보기</summary><div class="scroll"><table id="ytab"></table></div></details></section>
-<section id="videos"><div class="head"><h2>콘텐츠 <span class="en" lang="en">Videos</span></h2><p class="sub">쇼츠를 뺀 영상입니다. 누르면 유튜브가 열립니다. 조회수는 2026.12.23 기준입니다.</p></div><div class="chips" id="vf"></div><div id="vlist"></div></section>
+<section id="videos"><div class="head"><h2>콘텐츠 <span class="en" lang="en">Videos</span></h2></div><div class="chips" id="vf"></div><div id="vlist"></div></section>
 </div></div>
 </main>
 <footer><div class="w">김지영, 정화예술대학교 교양학부. 2026년 12월 24일 기준</div></footer>
@@ -365,14 +366,14 @@ const talks=[
 [2017,"The Relationship Between Work Engagement and Organizational Commitment: Proposing Research Agendas Through a Review of Literature","2017 AHRD Conference (San Antonio, USA, 2017.03.02–04)","Woocheol Kim, Jiyoung Kim, Hye Jung Woo, Junghyun Jo, Sang Hoon Park, Se Yung Lim, Jiwon Park, Jung Woo Kim","AHRD Cutting Edge Award"],
 [2015,"대학생의 영어전용기숙사 생활과 영어학습 경험","ICCBL (International Conference of Culture, Biography & Lifelong Learning, 2015.03.19)","임세영, 김지영"]
 ];
-// 유튜브: [ID, 제목, 길이(쇼츠는 ""), 조회수]
+// 유튜브: [ID, 제목, 길이(쇼츠는 ""), 조회수, 업로드일(한국 시간), 좋아요 수]  조회수·좋아요 수는 2026-12-25 유튜브 화면 기준
 const videos={
 "AI로 논문쓰기":[
-["ewne6cPbMqs","첫 논문을 AI로 쓰시는 중이라면 아셔야 하는 부분","17:32","3.1천"],
-["T6CsdmTepZA","대학원 입학하자마자 가장 먼저 사용해야 할 AI, 노트북LM 활용방법 시연","15:35","2.5천"],
-["V8pEnIejrUU","막막한 논문쓰기, GPT에게 매일 할일 요청하기","12:50","590"],
-["f5_nvljbMSc","AI로 논문쓰기: 내 모형과 적합한 이론 찾기","14:12","2.6천"],
-["BuAGAUb8AvQ","Chat GPT로 참고문헌을 정리해볼게요","17:28","5천"],
+["ewne6cPbMqs","첫 논문을 AI로 쓰시는 중이라면 아셔야 하는 부분","17:32","3,200","2026.12.03","86"],
+["T6CsdmTepZA","대학원 입학하자마자 가장 먼저 사용해야 할 AI, 노트북LM 활용방법 시연","15:35","2,548","2026.03.27","64"],
+["V8pEnIejrUU","막막한 논문쓰기, GPT에게 매일 할일 요청하기","12:50","591","2025.08.23","30"],
+["f5_nvljbMSc","AI로 논문쓰기: 내 모형과 적합한 이론 찾기","14:12","2,614","2024.12.19","93"],
+["BuAGAUb8AvQ","Chat GPT로 참고문헌을 정리해볼게요","17:28","5,093","2024.11.14","112"],
 ["9-oZFTDWe-0","AI로 서론 쓸 때 제일 많이 하는 실수","","615"],
 ["WnE3KB5tI6A","AI에게 서론 써줘-라고 하고 계신가요?","","442"],
 ["T6NZKKe1KcE","지도교수님 만나기 하루 전 필수! 노트북LM으로 내 논문 점검하기","","559"],
@@ -387,10 +388,10 @@ const videos={
 ["sFQR0fKY83U","논문요약, 영어논문읽기, AI논문읽기","","1.1천"],
 ["vJ9T86TeSGc","chatgpt, ai논문, 학술논문","","165"]],
 "질적연구 · NVivo":[
-["UNT1V13gj60","영화 〈가능한 사랑〉으로 보는 질적연구 윤리","13:32","197"],
-["gvWR0ZkftAg","질적연구, 실제 게재 논문으로 보는 5단계","3:17","239"],
-["0p9FPhS9Q10","질적연구, AI로 작성한 인터뷰 전사본 검토 실제 사례 (feat. 클로바노트, Nvivo)","29:16","1.7천"],
-["Nm08ztJl4H8","Nvivo 처음 쓰는 분, 이렇게만 하세요","26:47","4.3천"],
+["UNT1V13gj60","영화 〈가능한 사랑〉으로 보는 질적연구 윤리","13:32","200","2026.12.09","6"],
+["gvWR0ZkftAg","질적연구, 실제 게재 논문으로 보는 5단계","3:17","242","2026.11.21","7"],
+["0p9FPhS9Q10","질적연구, AI로 작성한 인터뷰 전사본 검토 실제 사례 (feat. 클로바노트, Nvivo)","29:16","1,790","2025.08.07","64"],
+["Nm08ztJl4H8","Nvivo 처음 쓰는 분, 이렇게만 하세요","26:47","4,320","2025.08.01","122"],
 ["V923Aeyc9Fw","\"그게 어떤 의미였어요?\" 바로 답하는 참여자는 많지 않습니다","","879"],
 ["kfDSwwTZ-lk","질문 10개를 준비해 가도 인터뷰는 그대로 흘러가지 않습니다","","238"],
 ["ol68sRiojjI","AI 인터뷰 전사본, 논문에서 사용할 수 있는 방법","","1.3천"],
@@ -400,22 +401,22 @@ const videos={
 ["B5zLrS_DIdM","통계만으로는 설명 안 되는 현상, 질적연구로 해봅시다","","2.3천"],
 ["ZMvRwraUEGc","NVivo 코딩 실전 예시! 코딩 단위 어떻게 정할까?","","2천"]],
 "통계 · 구조방정식":[
-["7Ipn1USQgVo","정말 귀한 구조방정식 특강 5부 (매개효과, Mplus 실습, 부트스트래핑)","12:44","50"],
-["Ge4ql5HhEqo","정말 귀한 구조방정식 특강 4부 (Mplus 경로분석, 적합도 기준·모델 수정·차이검정)","23:32","48"],
-["vSoz0q0Yl_U","정말 귀한 구조방정식 특강 3부 (Mplus 실제 실습, 측정모형 분석, 확인적 요인분석)","33:31","56"],
-["QresLYJIgQI","정말 귀한 구조방정식 특강 2부 (JASP로 예비 데이터 분석하기, VIF, 신뢰도, 상관관계)","52:48","245"],
-["R8ZaB79FoVE","정말 귀한 구조방정식 특강 1부 (유의수준, z, t값, 공분산, 적합도, 자유도)","34:24","308"],
-["pmIbAWC2l6s","Mplus 오류 해결: 구조방정식 error 메시지","10:44","215"],
-["KM4bjOcuw0M","Mplus로 구조방정식 시작하기","19:25","840"],
-["gJS9lC9CIG0","구조방정식 논문 읽는 법: 매개효과·조절된 매개효과 결과표 해석","41:13","745"],
-["J21GWl7ObrI","초보자용 구조방정식 분석: Mplus 이해하기","17:36","1.7천"],
-["xAxMjvNs4Is","통계분석 소프트웨어 꼭 사야할까?","26:24","335"]],
+["7Ipn1USQgVo","정말 귀한 구조방정식 특강 5부 (매개효과, Mplus 실습, 부트스트래핑)","12:44","60","2026.12.23","1"],
+["Ge4ql5HhEqo","정말 귀한 구조방정식 특강 4부 (Mplus 경로분석, 적합도 기준·모델 수정·차이검정)","23:32","58","2026.12.23","1"],
+["vSoz0q0Yl_U","정말 귀한 구조방정식 특강 3부 (Mplus 실제 실습, 측정모형 분석, 확인적 요인분석)","33:31","64","2026.12.23","1"],
+["QresLYJIgQI","정말 귀한 구조방정식 특강 2부 (JASP로 예비 데이터 분석하기, VIF, 신뢰도, 상관관계)","52:48","252","2026.12.11","6"],
+["R8ZaB79FoVE","정말 귀한 구조방정식 특강 1부 (유의수준, z, t값, 공분산, 적합도, 자유도)","34:24","320","2026.12.09","8"],
+["pmIbAWC2l6s","Mplus 오류 해결: 구조방정식 error 메시지","10:44","215","2025.04.07","16"],
+["KM4bjOcuw0M","Mplus로 구조방정식 시작하기","19:25","840","2024.12.17","17"],
+["gJS9lC9CIG0","구조방정식 논문 읽는 법: 매개효과·조절된 매개효과 결과표 해석","41:13","745","2024.10.28","33"],
+["J21GWl7ObrI","초보자용 구조방정식 분석: Mplus 이해하기","17:36","1,708","2023.10.03","62"],
+["xAxMjvNs4Is","통계분석 소프트웨어 꼭 사야할까?","26:24","335","2023.06.22","16"]],
 "연구주제 · 연구방법":[
-["UhoWPPK330o","양적·질적·문헌연구, 연구방법별로 알아두어야 할 점","8:16","288"],
-["HwcF9qJSngg","연구결과 해석시 대다수가 놓치는 부분: 내가 사용한 측정도구는 개념의 모든 특성을 포함하고 있을까","22:20","224"],
-["nCzm5b3BgpU","HRD 대표 연구방법별 개념 및 차이","13:50","1천"],
-["0MaaGovSViQ","가장 직관적인 연구방법 선정법","10:42","198"],
-["KP7zLsQAAus","논문 연구주제 정하는 법: 주제 설정부터 연구방법 결정까지 (대학원 특강)","1:17:19","1천"],
+["UhoWPPK330o","양적·질적·문헌연구, 연구방법별로 알아두어야 할 점","8:16","304","2026.12.04","11"],
+["HwcF9qJSngg","연구결과 해석시 대다수가 놓치는 부분: 내가 사용한 측정도구는 개념의 모든 특성을 포함하고 있을까","22:20","224","2025.06.20","14"],
+["nCzm5b3BgpU","HRD 대표 연구방법별 개념 및 차이","13:50","1,023","2024.11.01","29"],
+["0MaaGovSViQ","가장 직관적인 연구방법 선정법","10:42","198","2024.11.01","9"],
+["KP7zLsQAAus","논문 연구주제 정하는 법: 주제 설정부터 연구방법 결정까지 (대학원 특강)","1:17:19","1,078","2024.10.27","50"],
 ["VjEGHcbMI4U","꼭 밝혀야 할 다섯 가지: 통합적 문헌연구","","112"],
 ["mA_N8cEY9WA","메타연구·문헌연구, 제일 중요한 건 '문헌 선정 과정'입니다","","115"],
 ["j89qyWdJRcI","논문 주제, 고민하고 계신가요?","","1.6천"],
@@ -424,10 +425,10 @@ const videos={
 ["NKwQWoW4rCg","메타분석, 언제 써야 할까? 한눈에 정리!","","1.2천"],
 ["JKHWAVogirM","주제 → 연구방법! 이게 기본입니다","","308"]],
 "참고문헌 · 논문 찾기":[
-["aaxaiN-YLDY","참고문헌 인용방법: '등, 외, et al.'의 차이","56:49","2.7천"],
-["7GQnSKDgoU8","완전 간편해진 무료 논문 다운로드: 구글 학술검색","7:09","3.1천"],
-["C2ro9eel8qQ","참고문헌 최종점검법: 누락된 부분 찾기","20:45","890"],
-["C9N4DgO0h_k","논문 무료 다운로드: 구글스칼라, 학교 전자도서관","24:24","1.9천"],
+["aaxaiN-YLDY","참고문헌 인용방법: '등, 외, et al.'의 차이","56:49","2,760","2025.03.19","104"],
+["7GQnSKDgoU8","완전 간편해진 무료 논문 다운로드: 구글 학술검색","7:09","3,166","2024.03.13","97"],
+["C2ro9eel8qQ","참고문헌 최종점검법: 누락된 부분 찾기","20:45","890","2023.09.20","24"],
+["C9N4DgO0h_k","논문 무료 다운로드: 구글스칼라, 학교 전자도서관","24:24","1,908","2022.12.26","64"],
 ["EhyDq4KwZUE","학위논문, DOI 몇 개 써야 하나요?","","861"],
 ["JEAp53pSgE8","인용 틀린 부분 보이시나요? 진지하게 이해하러 가시죠","","1천"],
 ["loaLMo37dNo","APA 스타일 인용 퀴즈! 정답은?","","749"],
@@ -435,34 +436,34 @@ const videos={
 ["tFpjJ5p4K6w","영어논문 무료로 다운로드 받는 법","","1.1천"],
 ["qvq2BvNYqJQ","국내 KCI 논문 무료 다운로드 방법","","2.3천"]],
 "학위과정 · 투고 · 심사":[
-["BCmVInGJD-w","학위논문 최종심사 후 마지막 점검 리스트: 4개 확인하셨어요?","29:06","674"],
-["QbY3nposBps","학술지 심사의견 받았을 때 답변서 쓰는 법 (실제 심사의견 공개)","26:07","477"],
-["AonPhpGOXlE","프로포절 끝난 뒤 해야 할 일: 일정 관리와 측정도구 준비","16:14","624"],
-["RRp6LNEAdmw","봄학기 박사학위 논문작성 일정","14:10","2천"],
-["eR6nrFrbklQ","석사학위 논문작업일정 공유","13:47","656"],
-["YKtMM9x-bkQ","수료생 필독: 논문 프로포절 하실 시간입니다","23:29","1.5천"],
-["4-7K5IJxln8","학술지 투고의 모든것 part 2: 심사 프로세스, 심사의견","1:02:21","1.6천"],
-["JMDXZBUTysE","학술지 투고의 모든것 part 1: 학술지 선정 및 투고","50:33","1.4천"],
-["c56X9Fq1epQ","학위논문 프로세스 한번에 이해하기","34:53","1.6천"],
+["BCmVInGJD-w","학위논문 최종심사 후 마지막 점검 리스트: 4개 확인하셨어요?","29:06","674","2025.12.12","32"],
+["QbY3nposBps","학술지 심사의견 받았을 때 답변서 쓰는 법 (실제 심사의견 공개)","26:07","477","2025.05.30","19"],
+["AonPhpGOXlE","프로포절 끝난 뒤 해야 할 일: 일정 관리와 측정도구 준비","16:14","624","2023.06.16","32"],
+["RRp6LNEAdmw","봄학기 박사학위 논문작성 일정","14:10","2,079","2023.03.08","61"],
+["eR6nrFrbklQ","석사학위 논문작업일정 공유","13:47","656","2023.03.07","24"],
+["YKtMM9x-bkQ","수료생 필독: 논문 프로포절 하실 시간입니다","23:29","1,538","2023.03.07","62"],
+["4-7K5IJxln8","학술지 투고의 모든것 part 2: 심사 프로세스, 심사의견","1:02:21","1,669","2023.01.04","57"],
+["JMDXZBUTysE","학술지 투고의 모든것 part 1: 학술지 선정 및 투고","50:33","1,408","2023.01.04","48"],
+["c56X9Fq1epQ","학위논문 프로세스 한번에 이해하기","34:53","1,693","2022.12.23","74"],
 ["i8-HKJw7aJM","논문완성의 마지막 1%: 오타 하나로 논문 인상 무너질 수 있습니다","","494"],
 ["5m2PsTEA--c","수정논문 제출할 때 꼭 필요한 이것! 심사의견조치표","","1.1천"],
 ["GyoTlVkkanA","국내 논문 심사 결과 구분: 게재가, 수정후재심","","1.7천"]],
 "대학원 생활 · 육아":[
-["4yUjWoWq29s","대학원 등록 망설여지시나요? 경험자로서 드리는 현실 조언","16:28","303"],
-["CZKs2-aM86g","육아하며 학위논문 쓰는 분들을 위한 영상","26:01","441"],
-["dnDdNLJco98","대학원 방학 어떻게 지내고 계세요?","15:21","399"],
-["SRD5x8s12EQ","미국 스타벅스에서 발음 때문에 무시당한 썰: 스타벅스와 학회의 차이","9:08","293"],
+["4yUjWoWq29s","대학원 등록 망설여지시나요? 경험자로서 드리는 현실 조언","16:28","303","2025.12.15","18"],
+["CZKs2-aM86g","육아하며 학위논문 쓰는 분들을 위한 영상","26:01","442","2025.08.23","25"],
+["dnDdNLJco98","대학원 방학 어떻게 지내고 계세요?","15:21","399","2025.08.07","19"],
+["SRD5x8s12EQ","미국 스타벅스에서 발음 때문에 무시당한 썰: 스타벅스와 학회의 차이","9:08","293","2025.06.16","16"],
 ["mmFIWtR-Cqw","육아하며 틈새시간에 논문쓰기","","1.1천"],
 ["plZMrhyj_Ig","논문과 육아가 처음인 분","","2.3천"],
 ["KB7QoEXVc48","나만 논문 진도 못 나가는 것 같을 때","","601"],
 ["RUQW7h0KA6E","미국 스타벅스에서 당황스러운 경험을..","","1.4천"],
 ["RQj5mNHFCtI","Missing Son’s Graduation for a Conference","","746"]],
 "워크그릿 · 학회":[
-["S5kK71hIoyU","서울대 박사논문에 업무그릿이 쓰였어요!!","5:56","257"],
-["vSpIqbldoQ0","학회 처음 가는 대학원생이 꼭 해야 할 것 (발표 안 해도 가야 하는 이유)","18:42","445"],
-["9S0laRTS5a0","Work Grit: Persistence and Passion in the Workplace (AHRD 2025 Presentation)","17:00","200"],
-["XQGTuEL7PjI","grit at work: 업무그릿 연구소개","20:08","147"],
-["NFrCwrx1nqA","미국학회 발표: grit at work","13:02","327"],
+["S5kK71hIoyU","서울대 박사논문에 업무그릿이 쓰였어요!!","5:56","257","2025.06.18","16"],
+["vSpIqbldoQ0","학회 처음 가는 대학원생이 꼭 해야 할 것 (발표 안 해도 가야 하는 이유)","18:42","445","2025.06.05","19"],
+["9S0laRTS5a0","Work Grit: Persistence and Passion in the Workplace (AHRD 2025 Presentation)","17:00","200","2025.02.26","14"],
+["XQGTuEL7PjI","grit at work: 업무그릿 연구소개","20:08","147","2024.09.11","12"],
+["NFrCwrx1nqA","미국학회 발표: grit at work","13:02","327","2024.03.08","19"],
 ["qeBmOrDH5VE","Understanding Work Grit: Concepts & Studies","","144"]]
 };
 // 네트워크 [출발, 도착, 계수, 논문번호, 표시, 단위]
@@ -605,11 +606,11 @@ $('#tlist2').innerHTML=Object.entries(ext).filter(x=>x[1].k=='t').map(xRow).join
 const Y=[2022,2023,2024,2025,2026],G=[['구독자','연말 누적, 명',[2,188,439,1629,2637],0],['조회수','한 해 동안, 회',[16,2956,7904,52566,49219],0],['시청 시간','한 해 동안, 시간',[.3,177.1,454.7,1465.9,995],1]];
 const fm=(v,d)=>v.toLocaleString('ko-KR',{minimumFractionDigits:d,maximumFractionDigits:d});
 $('#charts').innerHTML=G.map(g=>{const m=Math.max(...g[2]);return `<div class="ch"><h3>${g[0]}</h3><p class="sub">${g[1]}</p><svg viewBox="0 0 320 210" role="img" aria-label="${g[0]} ${Y.map((y,i)=>y+'년 '+fm(g[2][i],g[3])).join(', ')}">${Y.map((y,i)=>{const h=Math.max(1,g[2][i]/m*150),x=8+i*63,r=Math.min(4,h);return `<g data-tip="${y}년 ${g[0]} ${fm(g[2][i],g[3])}"><rect x="${x-6}" y="0" width="63" height="206" fill="transparent"/><path class="bar1" d="M${x} 180V${180-h+r}q0 ${-r} ${r} ${-r}h${50-2*r}q${r} 0 ${r} ${r}V180z"/><text x="${x+25}" y="${180-h-7}" text-anchor="middle" font-weight="650">${fm(g[2][i],g[2][i]<1?1:0)}</text><text x="${x+25}" y="200" text-anchor="middle">${y}</text></g>`}).join('')}<path d="M0 180H320" stroke="#2C1814" stroke-width="1"/></svg></div>`}).join('');
-$('#ytab').innerHTML='<tr><th>연도</th><th class="r">구독 순증</th><th class="r">연말 누적 구독</th><th class="r">조회수</th><th class="r">시청 시간</th></tr>'+Y.map((y,i)=>`<tr class="num"><td>${y}${i==0?' (12.23부터)':i==4?' (12.23까지, 구독은 12.24까지)':''}</td><td class="r">${fm([2,186,251,1190,1008][i],0)}</td><td class="r">${fm(G[0][2][i],0)}</td><td class="r">${fm(G[1][2][i],0)}</td><td class="r">${fm(G[2][2][i],1)}</td></tr>`).join('');
+$('#ytab').innerHTML='<tr><th>연도</th><th class="r">구독 순증</th><th class="r">연말 누적 구독</th><th class="r">조회수</th><th class="r">시청 시간</th></tr>'+Y.map((y,i)=>`<tr class="num"><td>${y}</td><td class="r">${fm([2,186,251,1190,1008][i],0)}</td><td class="r">${fm(G[0][2][i],0)}</td><td class="r">${fm(G[1][2][i],0)}</td><td class="r">${fm(G[2][2][i],1)}</td></tr>`).join('');
 const tip=$('#tip');document.addEventListener('mousemove',e=>{const g=e.target.closest&&e.target.closest('[data-tip]');if(g){tip.textContent=g.dataset.tip;tip.style.opacity=1;tip.style.left=Math.min(innerWidth-200,e.clientX+14)+'px';tip.style.top=e.clientY-40+'px'}else tip.style.opacity=0});
 for(const k in videos){videos[k]=videos[k].filter(v=>v[2]);if(!videos[k].length)delete videos[k]}
 let vc='';const drawV=()=>{const cs=Object.keys(videos);$('#vf').innerHTML=['',...cs].map(c=>`<button class="btn" data-c="${c}" aria-pressed="${c==vc}">${c||'전체'} ${c?videos[c].length:cs.reduce((a,k)=>a+videos[k].length,0)}</button>`).join('');
- $('#vlist').innerHTML=cs.filter(c=>!vc||c==vc).map(c=>{const l=videos[c];return `<div class="cat"><h3>${c}<span>${l.length}편</span></h3><div class="vids">${l.map(v=>`<a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener"><img src="${thumbs[v[0]]}" alt="" loading="lazy"><span>${esc(v[1])}</span><small class="num"><span>${v[2]}</span><span>조회 ${v[3]}</span></small></a>`).join('')}</div></div>`}).join('')};
+ $('#vlist').innerHTML=cs.filter(c=>!vc||c==vc).map(c=>{const l=videos[c];return `<div class="cat"><h3>${c}<span>${l.length}편</span></h3><div class="vids">${l.map(v=>`<a href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener"><img src="${thumbs[v[0]]}" alt="" loading="lazy"><span>${esc(v[1])}</span><small class="num"><span>${v[4]}</span><span class="st"><span>${v[2]}</span><span>조회 ${v[3]}</span><span>좋아요 ${v[5]}</span></span></small></a>`).join('')}</div></div>`}).join('')};
 $('#vf').onclick=e=>{const b=e.target.closest('button');if(b){vc=b.dataset.c;drawV();$(`#vf [data-c="${vc}"]`).focus()}};drawV();
 // 화면 전환
 let view='cv',navPick='',pickY=0;const nav=[...document.querySelectorAll('.bar nav a')],secs=nav.map(a=>document.getElementById(a.hash.slice(1)));
